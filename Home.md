@@ -3,6 +3,7 @@
 This page lists team standards and general how-to!
 
 # Scraping Guidelines & Standards:
+This are general rules to be followed for every scraper for a resource.
 
 1. As far as possible scrape resources from the source directly rather than downloading them and working on scraper locally. We want to avoid adding data to the code repos as far as possible. E.g. If IRS source has link to the dataset directly here https://www.irs.gov/pub/irs-soi/eo1.csv which can directly be read in python as `pd.read_csv('https://www.irs.gov/pub/irs-soi/eo1.csv')`  
 
@@ -12,8 +13,10 @@ This page lists team standards and general how-to!
 
 4. Perform partial matching for the resource with other sources and `services` collection in MongoDb for possible duplicates.
 
-5. General standards: 
-  1. We only need 5 digit zip codes. (some resources have zip code as `98199-1563`, we are only interested in first 5 digits i.e. `98199`)
-  2. Avoid trailing spaces for every field entry.
-  2. We only need short forms for State (e.g. Washington as WA)
-  3. Standard for phone numbers?# 
+5. General coding standards: 
+
+ >  1. We only need 5 digit zip codes. (some resources have zip code as `98199-1563`, we are only interested in first 5 digits i.e. `98199`)
+>   2. Avoid starting and trailing spaces for every field entry.
+>   3. We only need short forms for State (e.g. Washington as WA)
+>   4. Standard for phone numbers?# 
+>   5. **DO NOT include mongo db and azure connection details in the code. Avoid check in code with username and password or connection strings.**
