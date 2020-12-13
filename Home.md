@@ -1,0 +1,19 @@
+# Welcome to the AddResources wiki!
+
+This page lists team standards and general how-to!
+
+# Scraping Guidelines & Standards:
+
+1. As far as possible scrape resources from the source directly rather than downloading them and working on scraper locally. We want to avoid adding data to the code repos as far as possible. E.g. If IRS source has link to the dataset directly here https://www.irs.gov/pub/irs-soi/eo1.csv which can directly be read in python as `pd.read_csv('https://www.irs.gov/pub/irs-soi/eo1.csv')`  
+
+2. Check for duplicate resource within the same csv file also. I.e. if resource_name, zipcode, address, city, state match for 2 or more entries in the csv. 
+
+3. Club duplicate resources by category. I.e. if the resource exits within same csv more than ones but it's category is different, we want to have all the categories for that resource clubbed into an array of categories which can work as `service_summary` field in mongo db collection. We want single entry for a resource in its corresponding mongodb collection with `service_summary` field having all the categories it's part of.
+
+4. Perform partial matching for the resource with other sources and `services` collection in MongoDb for possible duplicates.
+
+5. General standards: 
+  1. We only need 5 digit zip codes. (some resources have zip code as `98199-1563`, we are only interested in first 5 digits i.e. `98199`)
+  2. Avoid trailing spaces for every field entry.
+  2. We only need short forms for State (e.g. Washington as WA)
+  3. Standard for phone numbers?# 
