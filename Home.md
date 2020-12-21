@@ -21,4 +21,4 @@ This are general rules to be followed for every scraper for a resource.
 >   4. Standard for phone numbers? (xxx) xxx-xxxx
 >   5. **DO NOT include mongo db and azure connection details in the code. Avoid check in code with username and password or connection strings.**
 
-6. Naming convention to be in this format for the key names in tmpCollections so that it would match with the services collection:   name, address1, city, state, zip, country, serviceSummary, type, phone, contactEmail, website, schedules
+6. Naming convention to be in this format for the key names in tmpCollections so that it would match with the services collection:   name, address1, city, state, zip, country, serviceSummary, type(array), phone, contactEmail, website, schedules(array)
