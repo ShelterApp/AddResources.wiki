@@ -20,3 +20,5 @@ This are general rules to be followed for every scraper for a resource.
 >   3. We only need short forms for State (e.g. Washington as WA)
 >   4. Standard for phone numbers?# 
 >   5. **DO NOT include mongo db and azure connection details in the code. Avoid check in code with username and password or connection strings.**
+
+6. Naming convention to be in this format for the key names in tmpCollections so that it would match with the services collection:   name, address1, city, state, zip, serviceSummary, type(array), phone, contactEmail, website, schedules
