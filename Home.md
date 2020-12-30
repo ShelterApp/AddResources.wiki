@@ -9,7 +9,7 @@ This are general rules to be followed for every scraper for a resource.
 
 2. Check for duplicate resource within the same csv file also. I.e. if resource_name, zipcode, address, city, state match for 2 or more entries in the csv. 
 
-3. Club duplicate resources by category. I.e. if the resource exits within same csv more than ones but it's category is different, we want to have all the categories for that resource clubbed into an array of categories which can work as `serviceSummary` field in mongo db collection. We want single entry for a resource in its corresponding mongodb collection with `serviceSummary` field having all the categories it's part of.
+3. Club duplicate resources by category. I.e. if the resource exits within same csv more than ones but it's category is different, we want to have all the categories for that resource clubbed into string of categories (separated by comma) which can work as `serviceSummary` field in mongo db collection. We want single entry for a resource in its corresponding mongodb collection with `serviceSummary` field having all the categories it's part of.
 
 4. Perform partial matching for the resource with other sources and `services` collection in MongoDb for possible duplicates.
 
@@ -22,3 +22,4 @@ This are general rules to be followed for every scraper for a resource.
 >   5. **DO NOT include mongo db and azure connection details in the code. Avoid check in code with username and password or connection strings.**
 
 6. Naming convention to be in this format for the key names in tmpCollections so that it would match with the services collection:   name, address1, city, state, zip, country, serviceSummary, type(array), phone, contactEmail, website, schedules(array)
+
