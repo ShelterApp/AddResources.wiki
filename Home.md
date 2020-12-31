@@ -21,6 +21,7 @@ This are general rules to be followed for every scraper for a resource.
     3.1 Also we need to neglect military mailing locations i.e. AA, AE, AP
 >   4. Standard for phone numbers? (xxx) xxx-xxxx
 >   5. **DO NOT include mongo db and azure connection details in the code. Avoid check in code with username and password or connection strings.**
+       Check how to achieve that in separate instructions here 
 
 6. Naming convention to be in this format for the key names in tmpCollections so that it would match with the services collection:   
    - name 
