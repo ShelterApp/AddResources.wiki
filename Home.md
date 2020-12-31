@@ -36,4 +36,4 @@ This are general rules to be followed for every scraper for a resource.
    - schedules (array of string)
    - source (string) (Read #7 below)
 
-7. We maintain source field on tmp<collection> to identify corresponding data source for that service. This should match with name field one of the entries in data-sources collection in mongoDB, so that we can quickly find more details about that data source e.g when was it last scraped etc.
+7. We maintain source field on tmpCollection to identify corresponding data source for that service. This should match with name field on one of the entries in data-sources collection in mongoDB, so that we can quickly find more details about that data source e.g when was it last scraped etc.
