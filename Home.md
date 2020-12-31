@@ -18,6 +18,7 @@ This are general rules to be followed for every scraper for a resource.
  >  1. We only need 5 digit zip codes. (some resources have zip code as `98199-1563`, we are only interested in first 5 digits i.e. `98199`)
 >   2. Avoid starting and trailing spaces for every field entry.
 >   3. We only need short forms for State (e.g. Washington as WA)
+    3.1 Also we need to neglect military mailing locations i.e. AA, AE, AP
 >   4. Standard for phone numbers? (xxx) xxx-xxxx
 >   5. **DO NOT include mongo db and azure connection details in the code. Avoid check in code with username and password or connection strings.**
 
