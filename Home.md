@@ -36,5 +36,8 @@ This are general rules to be followed for every scraper for a resource.
    - website 
    - schedules (array of string)
    - source (string) (Read #7 below)
+   - notes (text/string) (Read #8 below)
 
 7. We maintain source field on tmpCollection to identify corresponding data source for that service. This should match with name field on one of the entries in data-sources collection in mongoDB, so that we can quickly find more details about that data source e.g when was it last scraped etc.
+
+8. While scraping the data if there are special mentions which you would want to highlight for volunteer portal you can put it here. For Example: A service you are scraping might have a field indicating that service might be `temporarily closed`. You would want to mention that in our collection so better put it notes column.
