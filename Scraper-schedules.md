@@ -1,6 +1,6 @@
 This page maintains the frequency for our scrapers which are run using Azure Functions (Consumption/Serverless plan).
 
-_Note: Unfortunately Azure functions doesn't allow specifying the timezone for Linux env functions on consumption plan._
+_Note: Unfortunately Azure functions doesn't allow specifying the timezone for Linux Consumption plan._
 
 Scraper | Schedule
 -- | --
