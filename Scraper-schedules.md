@@ -16,10 +16,9 @@ No | Scraper | Schedule | Cron Expression
 7| British Columbia Food Banks | Every 2 months on Wed at 12 PM UTC | "0 0 12 * */2 Wed"
 8| Oregon Food Banks| Every month on first Wed at 12 PM UTC | "0 0 12 1-7 * Wed"
 9| Missouri Food Banks | Every month on first Wed at 3 PM UTC | "0 0 15 1-7 * Wed"
-10| British Columbia Food Banks | Every month on first Wed at 6 PM UTC | "0 0 15 1-7 * Wed"
-11| California Food Resources | Every month on Thurs at 12 PM UTC | "0 0 12 1-7 * Thu"
-12| Pittsburgh Services | Every month on Thursday at 3 PM UTC | "0 0 15 1-7 * Thu"
-13| Baltimore Shelters | Every month on Friday 12 PM UTC | "0 0 12 1-7 * Fri"
-14| Little Help Book | Every month Friday 3 PM UTC | "0 0 15 1-7 * Fri"
+10| California Food Resources | Every month on Thurs at 12 PM UTC | "0 0 12 1-7 * Thu"
+11| Pittsburgh Services | Every month on Thursday at 3 PM UTC | "0 0 15 1-7 * Thu"
+12| Baltimore Shelters | Every month on Friday 12 PM UTC | "0 0 12 1-7 * Fri"
+13| Little Help Book | Every month Friday 3 PM UTC | "0 0 15 1-7 * Fri"
 
 
