@@ -1,5 +1,6 @@
 This page maintains the frequency for our scrapers which are run using Azure Functions (Consumption/Serverless plan). This is specified using cron job expression in `function.json` file for every scraper. More on azure cron expression can be found [here](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer?tabs=csharp#ncrontab-expressions) 
 
+In order to make Azure function run on a new schedule, copy the cron exepression to `function.json` file in corresponding function directory.
 _Notes: 
 * Unfortunately Azure functions doesn't allow specifying the timezone for Linux Consumption plan.
 * Following website can be used for cron job creation _
