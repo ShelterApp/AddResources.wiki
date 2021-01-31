@@ -2,7 +2,8 @@ This page maintains the frequency for our scrapers which are run using Azure Fun
 
 In order to make Azure function run on a new schedule, copy the cron exepression to `function.json` file in corresponding function directory.
 _Notes: 
-* Unfortunately Azure functions doesn't allow specifying the timezone for Linux Consumption plan.
+* Unfortunately Azure functions doesn't allow specifying the timezone for Linux Consumption plan. Hence all the times specified here in 
+cron expression are in UTC time zone.
 * Following website can be used for cron job creation _
 
 
