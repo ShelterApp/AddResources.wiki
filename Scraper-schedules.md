@@ -25,3 +25,4 @@ No | Scraper | Schedule | Cron Expression
 14| NYC Drop in Centers | Every month first Friday 6 PM UTC | "0 0 18 1-7 * Fri"
 15| NYC Runaway and homeless youth | Every month first Saturday 12 PM UTC | "0 0 12 1-7 * Sat"
 16| Veterans Centers | Every month first Saturday 3 PM UTC | "0 0 15 1-7 * Sat"
+17| Summer Meal Sites | Every first Sunday in April every year at 12 PM UTC | "0 0 12 1-7 Apr Sun"
